@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fishing For Ideas</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🎣</text></svg>" />
+    <link rel="stylesheet" href="/src/ui/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene"></canvas>
+
+      <!-- Heads-up display -->
+      <div id="hud" class="hidden">
+        <!-- Crosshair / cast reticle -->
+        <div id="reticle"></div>
+
+        <!-- Top-left: compass + wind readout -->
+        <div id="nav-panel">
+          <canvas id="compass" width="140" height="140"></canvas>
+          <div id="nav-readout">
+            <div class="row"><span class="label">HEADING</span><span id="heading-val">0°</span></div>
+            <div class="row"><span class="label">SPEED</span><span id="speed-val">0.0 kn</span></div>
+            <div class="row"><span class="label">WIND</span><span id="wind-val">— 0</span></div>
+            <div class="row"><span class="label">SAIL</span><span id="sail-val">0%</span></div>
+            <div class="row"><span class="label">POINT</span><span id="point-val">—</span></div>
+          </div>
+        </div>
+
+        <!-- Top-right: zone / weather status -->
+        <div id="zone-panel">
+          <div id="zone-name">Open Water</div>
+          <div id="zone-detail"></div>
+        </div>
+
+        <!-- Bottom-center: tool belt -->
+        <div id="toolbelt"></div>
+
+        <!-- Bottom-left: prompt hints -->
+        <div id="hint"></div>
+
+        <!-- Fish caught modal -->
+        <div id="catch-modal" class="hidden">
+          <div class="catch-card">
+            <div id="catch-fish-vis"></div>
+            <div class="catch-body">
+              <div class="catch-label">You reeled in an idea</div>
+              <div id="catch-idea">—</div>
+              <div id="catch-meta"></div>
+              <div class="catch-actions">
+                <button id="keep-btn">Keep it (K)</button>
+                <button id="release-btn">Throw it back (R)</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Journal (kept ideas) -->
+        <div id="journal" class="hidden">
+          <div class="journal-head">
+            <h2>Journal — Ideas Kept</h2>
+            <button id="journal-close">Close (J)</button>
+          </div>
+          <ul id="journal-list"></ul>
+        </div>
+      </div>
+
+      <!-- Start / loading overlay -->
+      <div id="overlay">
+        <div class="overlay-card">
+          <h1>Fishing&nbsp;For&nbsp;Ideas</h1>
+          <p class="tagline">Sail the open water. Cast your line. Every fish carries an idea.</p>
+          <div id="overlay-status">Loading the tide…</div>
+          <button id="start-btn" disabled>Set Sail</button>
+          <div class="controls-help">
+            <div><kbd>Click</kbd> to look around · <kbd>Esc</kbd> to release the mouse</div>
+            <div><kbd>1</kbd>–<kbd>5</kbd> or <kbd>scroll</kbd> to switch tools</div>
+            <div><kbd>A</kbd>/<kbd>D</kbd> turn the wheel · <kbd>W</kbd>/<kbd>S</kbd> trim the sail</div>
+            <div><kbd>Click</kbd> to cast &amp; reel the rod · <kbd>J</kbd> journal</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

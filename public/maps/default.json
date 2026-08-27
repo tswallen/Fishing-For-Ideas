@@ -1,0 +1,192 @@
+{
+  "format": "fishing-for-ideas.map",
+  "version": 1,
+  "name": "Coast of Good Intentions",
+  "seed": 4077,
+  "size": 2400,
+  "spawn": {
+    "x": 0,
+    "z": 0,
+    "heading": 212
+  },
+  "wind": {
+    "direction": 147,
+    "strength": 10.2
+  },
+  "islands": [
+    {
+      "id": "isle-0",
+      "name": "Someday Cay",
+      "x": -924,
+      "z": 768,
+      "radius": 133,
+      "height": 65,
+      "seed": 2921311512,
+      "trees": 10
+    },
+    {
+      "id": "isle-1",
+      "name": "Feature Creep Reef",
+      "x": 395,
+      "z": 492,
+      "radius": 157,
+      "height": 130,
+      "seed": 2090774025,
+      "trees": 10
+    },
+    {
+      "id": "isle-2",
+      "name": "Rough Draft Rock",
+      "x": -413,
+      "z": 580,
+      "radius": 181,
+      "height": 91,
+      "seed": 502710772,
+      "trees": 7
+    },
+    {
+      "id": "isle-3",
+      "name": "The Rewrite",
+      "x": 694,
+      "z": 689,
+      "radius": 139,
+      "height": 103,
+      "seed": 3798933182,
+      "trees": 9
+    },
+    {
+      "id": "isle-4",
+      "name": "Vaporware Vale",
+      "x": -971,
+      "z": -835,
+      "radius": 159,
+      "height": 62,
+      "seed": 1991604448,
+      "trees": 6
+    },
+    {
+      "id": "isle-5",
+      "name": "The Placeholder",
+      "x": -120,
+      "z": 561,
+      "radius": 145,
+      "height": 92,
+      "seed": 2753495938,
+      "trees": 3
+    },
+    {
+      "id": "isle-6",
+      "name": "Sketchpad Isle",
+      "x": 148,
+      "z": -964,
+      "radius": 84,
+      "height": 40,
+      "seed": 2593784060,
+      "trees": 10
+    },
+    {
+      "id": "isle-7",
+      "name": "Napkin Island",
+      "x": -548,
+      "z": -660,
+      "radius": 99,
+      "height": 46,
+      "seed": 1935998859,
+      "trees": 13
+    }
+  ],
+  "zones": [
+    {
+      "id": "zone-0",
+      "x": 585,
+      "z": -548,
+      "radius": 236,
+      "type": "weather",
+      "weather": "sun",
+      "intensity": 0.61
+    },
+    {
+      "id": "zone-1",
+      "x": 965,
+      "z": -124,
+      "radius": 234,
+      "type": "wind",
+      "direction": 6,
+      "strength": 10.9
+    },
+    {
+      "id": "zone-2",
+      "x": -77,
+      "z": 14,
+      "radius": 227,
+      "type": "wind",
+      "direction": 77,
+      "strength": 17.9
+    },
+    {
+      "id": "zone-3",
+      "x": 967,
+      "z": 103,
+      "radius": 376,
+      "type": "current",
+      "direction": 246,
+      "strength": 3.1
+    },
+    {
+      "id": "zone-4",
+      "x": -919,
+      "z": 392,
+      "radius": 286,
+      "type": "current",
+      "direction": 89,
+      "strength": 2.7
+    },
+    {
+      "id": "zone-5",
+      "x": 418,
+      "z": 245,
+      "radius": 190,
+      "type": "weather",
+      "weather": "storm",
+      "intensity": 0.79
+    },
+    {
+      "id": "zone-6",
+      "x": -437,
+      "z": 724,
+      "radius": 290,
+      "type": "wind",
+      "direction": 82,
+      "strength": 13.8
+    },
+    {
+      "id": "zone-7",
+      "x": 926,
+      "z": -578,
+      "radius": 204,
+      "type": "current",
+      "direction": 197,
+      "strength": 2.5
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "spot-0",
+      "x": -840,
+      "z": 620,
+      "radius": 196
+    },
+    {
+      "id": "spot-1",
+      "x": -286,
+      "z": -310,
+      "radius": 244
+    },
+    {
+      "id": "spot-2",
+      "x": 390,
+      "z": 430,
+      "radius": 161
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "fishing-for-ideas",
+  "version": "0.1.0",
+  "description": "A first-person browser sailing & fishing game where every fish carries an idea.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "generate-map": "node scripts/generate-map.mjs"
+  },
+  "keywords": [
+    "game",
+    "three.js",
+    "sailing",
+    "fishing",
+    "webgl"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.4.10"
+  },
+  "dependencies": {
+    "three": "^0.169.0"
+  }
+}
